@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
         - name: shop
-          image: ghcr.io/mkfayyaz/shop:latest    # CI overwrites this line
+          image: ghcr.io/mkfayyaz/shop:a32d436bb7b84c3fe6730f0933ddef7a00bbff92
           ports: [{ containerPort: 8080 }]
           readinessProbe: { httpGet: { path: /healthz, port: 8080 }, initialDelaySeconds: 3 }
           livenessProbe:  { httpGet: { path: /healthz, port: 8080 }, initialDelaySeconds: 10 }
